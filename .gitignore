@@ -1,0 +1,5 @@
+strata_monitor.exe
+dist/
+*.log
+bin/
+obj/
